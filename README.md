@@ -1,14 +1,14 @@
 # Hi there, I'm Ilma Hindija 👋
 
-**Master’s student · Web and Android development**
+**Master’s student · Full-stack and Android development**
 
 ## About Me
 
 I am a Master's student in Computer Science and Informatics at the Faculty of Electrical Engineering, University of Sarajevo.
 
-I build web and Android apps through coursework and team projects. My projects include a sports league platform, a collaborative screenplay editor, and an Android news reader.
+I enjoy building for the web and Android. On the web, I like working across the frontend and backend, from building interfaces to writing APIs and working with relational databases.
 
-I’ve worked with React, Express, and ASP.NET Core on web projects and with Kotlin and Jetpack Compose on Android. I’m also learning how to deploy the apps I build. You can try a few of them below.
+Through coursework and team projects, I’ve worked on real-time features and tested applications at different stages of development. I’m currently learning more about running and deploying web applications with Docker.
 
 ## Technologies & Tools
 
