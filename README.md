@@ -58,7 +58,7 @@ Through academic projects and team collaboration, I have worked on full-stack pl
 
 ## Featured Projects
 
-- [Sport.ba](https://github.com/ihindija1/SI---Grupa-6) - sports league and facility management platform
+- [Sport.ba](https://github.com/ihindija1/SI---Grupa-6) - sports league and facility management platform · [Live Demo](https://sportba-portfolio.onrender.com)
 - [ETForum](https://github.com/ihindija1/ETForum) - academic community platform built with ASP.NET Core MVC
 - [ScenarijPro](https://github.com/ihindija1/ScenarijPro) - collaborative screenwriting application with concurrency control · [Live Demo](https://scenarijpro-production.up.railway.app)
 - [NewsFeedApp](https://github.com/ihindija1/KotlinNewsApp) - native Android news application built with Kotlin and Jetpack Compose · [Download demo APK](https://github.com/ihindija1/KotlinNewsApp/releases/download/portfolio-demo-v1.0.0/KotlinNewsApp-Portfolio-Demo.apk)
