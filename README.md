@@ -1,7 +1,5 @@
 # Hi there, I'm Ilma Hindija 👋
 
-**Master’s student · Full-stack and Android development**
-
 ## About Me
 
 I am a Master's student in Computer Science and Informatics at the Faculty of Electrical Engineering, University of Sarajevo.
