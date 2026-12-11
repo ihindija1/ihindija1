@@ -6,9 +6,7 @@
 
 I am a Master's student in Computer Science and Informatics at the Faculty of Electrical Engineering, University of Sarajevo.
 
-I enjoy building for the web and Android. On the web, I like working across the frontend and backend, from building interfaces to writing APIs and working with relational databases.
-
-Through coursework and team projects, I’ve worked on real-time features and tested applications at different stages of development. I’m currently learning more about running and deploying web applications with Docker.
+My academic work has focused on web and Android applications. Through coursework and team projects, I have gained experience with relational databases, real-time features, and software testing. I am also interested in how applications are deployed and maintained.
 
 ## Technologies & Tools
 
