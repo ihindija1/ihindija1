@@ -6,7 +6,13 @@
 
 I am a Master's student in Computer Science and Informatics at the Faculty of Electrical Engineering, University of Sarajevo.
 
-My academic work has focused on web and Android applications. Through coursework and team projects, I have gained experience with relational databases, real-time features, and software testing. I am also interested in how applications are deployed and maintained.
+I'm interested in software engineering, cloud technologies, and AI. I've built web and Android applications through coursework and team projects.
+
+## What I Focus On
+
+- Developing REST APIs and working with relational databases
+- Testing web and Android applications
+- Running and deploying applications with Docker
 
 ## Technologies & Tools
 
