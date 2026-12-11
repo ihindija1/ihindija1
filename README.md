@@ -1,23 +1,14 @@
 # Hi there, I'm Ilma Hindija 👋
 
-**Software Engineering Student | Full-Stack Developer | Mobile & Cloud Enthusiast**
+**Master’s student · Web and Android development**
 
 ## About Me
 
 I am a Master's student in Computer Science and Informatics at the Faculty of Electrical Engineering, University of Sarajevo.
 
-I enjoy building practical software solutions across web, backend, and Android development, with a focus on clean architecture, reliable data handling, and well-tested applications.
+I build web and Android apps through coursework and team projects. My projects include a sports league platform, a collaborative screenplay editor, and an Android news reader.
 
-Through academic projects and team collaboration, I have worked on full-stack platforms, REST APIs, real-time features, native Android applications, relational databases, and containerized development environments.
-
-## What I Focus On
-
-- Building modern full-stack web applications
-- Developing backend services and REST APIs
-- Creating native Android applications
-- Designing and working with relational databases
-- Applying software testing and quality assurance practices
-- Learning more about cloud infrastructure and scalable systems
+I’ve worked with React, Express, and ASP.NET Core on web projects and with Kotlin and Jetpack Compose on Android. I’m also learning how to deploy the apps I build. You can try a few of them below.
 
 ## Technologies & Tools
 
@@ -46,15 +37,6 @@ Through academic projects and team collaboration, I have worked on full-stack pl
 ![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
-## How I Use Them
-
-- **React, Vite, HTML, CSS, and Tailwind CSS** for responsive web interfaces
-- **Node.js, Express, ASP.NET Core, and Go** for backend services and APIs
-- **Kotlin and Jetpack Compose** for native Android development
-- **PostgreSQL, MySQL, SQL Server, Prisma, and Entity Framework** for relational data modeling and persistence
-- **Docker** for reproducible development environments and multi-service applications
-- **JUnit, Jest, Vitest, Selenium, Postman, and MockWebServer** for unit, integration, API, and automated testing
 
 ## Featured Projects
 
